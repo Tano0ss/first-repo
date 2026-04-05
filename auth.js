@@ -1,0 +1,1 @@
+function validateUser() { return true; }
