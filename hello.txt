@@ -1,1 +1,1 @@
-Новый текст в main
+Текст из feature-rebase и main вместе
